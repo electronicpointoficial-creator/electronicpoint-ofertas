@@ -1,0 +1,337 @@
+{
+ "historico_total_antiga": 39,
+ "historico_obs": "39 cliques pagina antiga ate 2027-01-01 14:27; somar ao total novo. Por produto so os conhecidos abaixo (24); restantes 15 sem detalhe, nao inventar.",
+ "namespace": "electronicpointoficial-creator.github.io",
+ "api": "https://abacus.jasoncameron.dev",
+ "leitura": "/get/<namespace>/<chave> (nunca /hit para ler)",
+ "chaves_globais": [
+  "visitas",
+  "total"
+ ],
+ "produtos": [
+  {
+   "chave": "p-2mcrrh2",
+   "nome": "Fone Samsung Galaxy Buds Core Bluetooth 5.4 Original",
+   "link": "https://meli.la/2Mcrrh2",
+   "historico_conhecido": 0
+  },
+  {
+   "chave": "p-16ewwos",
+   "nome": "Samsung Galaxy A54 5G 128GB Preto RECONDICIONADO",
+   "link": "https://meli.la/16Ewwos",
+   "historico_conhecido": 0
+  },
+  {
+   "chave": "p-2sk8uyj",
+   "nome": "Plataforma Vibratória 199 Níveis Controle Remoto Bluetooth ISTORY",
+   "link": "https://meli.la/2Sk8uYj",
+   "historico_conhecido": 0
+  },
+  {
+   "chave": "p-2ta7hls",
+   "nome": "Bicicleta Spinning ALS SPORTS 120kg Inércia 13kg BCSP50VM",
+   "link": "https://meli.la/2Ta7HLs",
+   "historico_conhecido": 0
+  },
+  {
+   "chave": "p-28mcc7h",
+   "nome": "Espelho Orgânico com LED 170x70 cm Flame",
+   "link": "https://meli.la/28mcC7H",
+   "historico_conhecido": 0
+  },
+  {
+   "chave": "p-2a16rhr",
+   "nome": "Cadeira Ergonômica Presidente Arcanis Marqs Home",
+   "link": "https://meli.la/2A16RHr",
+   "historico_conhecido": 0
+  },
+  {
+   "chave": "p-26dztcz",
+   "nome": "Air Fryer Mondial AFN-40-BFT",
+   "link": "https://meli.la/26DZTCz",
+   "historico_conhecido": 0
+  },
+  {
+   "chave": "p-1rn9m2d",
+   "nome": "Câmera Intelbras iM4 C Wi-Fi Full HD 360°",
+   "link": "https://meli.la/1RN9m2D",
+   "historico_conhecido": 0
+  },
+  {
+   "chave": "p-1buzpm4",
+   "nome": "Ventilador de Mesa Mondial VSP-40-W 40cm",
+   "link": "https://meli.la/1buzPm4",
+   "historico_conhecido": 0
+  },
+  {
+   "chave": "p-1vdbgfo",
+   "nome": "Tablet 11.6\" 16GB RAM 512GB com teclado e caneta",
+   "link": "https://meli.la/1VdBGFo",
+   "historico_conhecido": 4
+  },
+  {
+   "chave": "p-2v9isbs",
+   "nome": "Caixa Torre Amvox ACA 5500 Paredão",
+   "link": "https://meli.la/2v9isbS",
+   "historico_conhecido": 0
+  },
+  {
+   "chave": "p-1ub4ath",
+   "nome": "Motorola Moto G17 128GB",
+   "link": "https://meli.la/1UB4aTH",
+   "historico_conhecido": 0
+  },
+  {
+   "chave": "p-15awrkt",
+   "nome": "Alto Falante Subwoofer Bomber Bicho Papão 12\" 600W",
+   "link": "https://meli.la/15aWrKT",
+   "historico_conhecido": 0
+  },
+  {
+   "chave": "p-2dv9sbj",
+   "nome": "Caixa de Som Karaokê NDL RGB",
+   "link": "https://meli.la/2Dv9Sbj",
+   "historico_conhecido": 5
+  },
+  {
+   "chave": "p-2gtwjnw",
+   "nome": "Fone Bluetooth Basike TWS Gancho",
+   "link": "https://meli.la/2GtWjnW",
+   "historico_conhecido": 0
+  },
+  {
+   "chave": "p-1i6qr8h",
+   "nome": "Smartwatch Novante GPS IP68",
+   "link": "https://meli.la/1i6qR8h",
+   "historico_conhecido": 0
+  },
+  {
+   "chave": "p-2qhbyqt",
+   "nome": "Power Bank 50.000mAh Turbo",
+   "link": "https://meli.la/2Qhbyqt",
+   "historico_conhecido": 0
+  },
+  {
+   "chave": "p-1zn9bkd",
+   "nome": "Fone Bluetooth Inova",
+   "link": "https://meli.la/1ZN9Bkd",
+   "historico_conhecido": 0
+  },
+  {
+   "chave": "p-1tgmtjm",
+   "nome": "Caixa de Som AIWA SP-01 20W",
+   "link": "https://meli.la/1tgmTjm",
+   "historico_conhecido": 4
+  },
+  {
+   "chave": "p-2kagtqg",
+   "nome": "Fone Soundcore P20i Azul",
+   "link": "https://meli.la/2kAgtQG",
+   "historico_conhecido": 6
+  },
+  {
+   "chave": "p-1vkphm1",
+   "nome": "Tênis Olympikus Atmos Feminino",
+   "link": "https://mercadolivre.com/sec/1vkpHM1",
+   "historico_conhecido": 5
+  },
+  {
+   "chave": "p-1be4jvf",
+   "nome": "Samsung Galaxy A36 5G 256GB Preto",
+   "link": "https://meli.la/1bE4jvf",
+   "historico_conhecido": 0
+  },
+  {
+   "chave": "p-1ypuumb",
+   "nome": "Sanduicheira Grill Sumay",
+   "link": "https://meli.la/1yPuUMb",
+   "historico_conhecido": 0
+  },
+  {
+   "chave": "p-2y3lyl1",
+   "nome": "Mouse Gamer Redragon Tiger 2 M709-1",
+   "link": "https://meli.la/2Y3LYL1",
+   "historico_conhecido": 0
+  },
+  {
+   "chave": "p-1wmojhr",
+   "nome": "Samsung Galaxy S25 Ultra 5G 256GB 12GB",
+   "link": "https://meli.la/1WMoJhr",
+   "historico_conhecido": 0
+  },
+  {
+   "chave": "p-2h6unsw",
+   "nome": "Bicicleta Aro 29 Aço Carbono",
+   "link": "https://meli.la/2H6unSW",
+   "historico_conhecido": 0
+  },
+  {
+   "chave": "p-1ew9hn8",
+   "nome": "Fone Bluetooth F9-5",
+   "link": "https://meli.la/1eW9hn8",
+   "historico_conhecido": 0
+  },
+  {
+   "chave": "p-1zvb6cs",
+   "nome": "Conjunto Panelas Antiaderente 10 Peças",
+   "link": "https://meli.la/1Zvb6cS",
+   "historico_conhecido": 0
+  },
+  {
+   "chave": "p-2hfwzme",
+   "nome": "Smart TV Philco 32\" Roku",
+   "link": "https://meli.la/2hfWzMe",
+   "historico_conhecido": 0
+  },
+  {
+   "chave": "p-2rrqdfg",
+   "nome": "Maquininha Cortar Cabelo Dragão Buda",
+   "link": "https://meli.la/2rRQdfG",
+   "historico_conhecido": 0
+  },
+  {
+   "chave": "p-2cv738b",
+   "nome": "Fone Bluetooth TWS Esportivo Xt80",
+   "link": "https://meli.la/2CV738b",
+   "historico_conhecido": 0
+  },
+  {
+   "chave": "p-2sd7xkf",
+   "nome": "Fone Bluetooth TWS K30",
+   "link": "https://meli.la/2sD7XKf",
+   "historico_conhecido": 0
+  },
+  {
+   "chave": "p-2vosnnv",
+   "nome": "Módulo Taramps TS400x4",
+   "link": "https://mercadolivre.com/sec/2VoSnNV",
+   "historico_conhecido": 0
+  },
+  {
+   "chave": "p-1dqcp2b",
+   "nome": "Motorola Edge 60 Neo",
+   "link": "https://meli.la/1dQcp2B",
+   "historico_conhecido": 0
+  },
+  {
+   "chave": "p-2nun7nw",
+   "nome": "Cortador de Cabelo Mondial CR-02",
+   "link": "https://mercadolivre.com/sec/2nUn7Nw",
+   "historico_conhecido": 0
+  },
+  {
+   "chave": "p-1e2pasv",
+   "nome": "Chave de Impacto",
+   "link": "https://mercadolivre.com/sec/1E2paSv",
+   "historico_conhecido": 0
+  },
+  {
+   "chave": "p-1uwelsn",
+   "nome": "Parafusadeira Black Tools TB-21PW",
+   "link": "https://mercadolivre.com/sec/1uWELSN",
+   "historico_conhecido": 0
+  },
+  {
+   "chave": "p-2uxmgyy",
+   "nome": "Aspirador WAP GTW10",
+   "link": "https://mercadolivre.com/sec/2UXmgyy",
+   "historico_conhecido": 0
+  },
+  {
+   "chave": "p-1l5n5gs",
+   "nome": "Aspirador WAP High Speed",
+   "link": "https://mercadolivre.com/sec/1L5n5Gs",
+   "historico_conhecido": 0
+  },
+  {
+   "chave": "p-1vvur4a",
+   "nome": "TV AIWA 32\"",
+   "link": "https://mercadolivre.com/sec/1VVur4A",
+   "historico_conhecido": 0
+  },
+  {
+   "chave": "p-2psvhga",
+   "nome": "Boombox AWS-BBS-02-A",
+   "link": "https://mercadolivre.com/sec/2psVHGA",
+   "historico_conhecido": 0
+  },
+  {
+   "chave": "p-2fmmot7",
+   "nome": "Projetor HY320",
+   "link": "https://meli.la/2FMmot7",
+   "historico_conhecido": 0
+  },
+  {
+   "chave": "p-23r8cht",
+   "nome": "Samsung Galaxy Tab A9",
+   "link": "https://mercadolivre.com/sec/23R8CHT",
+   "historico_conhecido": 0
+  },
+  {
+   "chave": "p-1dem85r",
+   "nome": "Samsung Galaxy A16",
+   "link": "https://mercadolivre.com/sec/1dEM85R",
+   "historico_conhecido": 0
+  },
+  {
+   "chave": "p-19jzsme",
+   "nome": "Motorola Moto G05",
+   "link": "https://mercadolivre.com/sec/19jzSmE",
+   "historico_conhecido": 0
+  },
+  {
+   "chave": "p-2ktufls",
+   "nome": "Ferro Black+Decker",
+   "link": "https://mercadolivre.com/sec/2KTUfLs",
+   "historico_conhecido": 0
+  },
+  {
+   "chave": "p-1ohzzmi",
+   "nome": "Kit 2 Câmeras Icsee",
+   "link": "https://mercadolivre.com/sec/1ohZzmi",
+   "historico_conhecido": 0
+  },
+  {
+   "chave": "p-1lfyypq",
+   "nome": "Caixa Mondial CM-400",
+   "link": "https://mercadolivre.com/sec/1LfYyPQ",
+   "historico_conhecido": 0
+  },
+  {
+   "chave": "p-1u8x4ui",
+   "nome": "Cooktop Elgin",
+   "link": "https://mercadolivre.com/sec/1u8X4Ui",
+   "historico_conhecido": 0
+  },
+  {
+   "chave": "p-216egkc",
+   "nome": "Chaleira Atacama",
+   "link": "https://mercadolivre.com/sec/216eGkc",
+   "historico_conhecido": 0
+  },
+  {
+   "chave": "p-1ykha14",
+   "nome": "Liquidificador Mondial L-99",
+   "link": "https://mercadolivre.com/sec/1YkHA14",
+   "historico_conhecido": 0
+  },
+  {
+   "chave": "p-17cptcl",
+   "nome": "Parafusadeira 48V",
+   "link": "https://mercadolivre.com/sec/17cPTcL",
+   "historico_conhecido": 0
+  },
+  {
+   "chave": "p-2mgxsks",
+   "nome": "Ventilador VSP-30-B",
+   "link": "https://mercadolivre.com/sec/2mgxsks",
+   "historico_conhecido": 0
+  },
+  {
+   "chave": "p-1vsqtyu",
+   "nome": "Balança Digital",
+   "link": "https://mercadolivre.com/sec/1vSqtYu",
+   "historico_conhecido": 0
+  }
+ ]
+}
