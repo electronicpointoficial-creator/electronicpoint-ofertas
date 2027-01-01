@@ -65,5 +65,5 @@ function hit(k){try{fetch('https://abacus.jasoncameron.dev/hit/'+NS+'/'+k,{mode:
 function filtrar(){let q=document.getElementById('busca').value.toLowerCase();document.querySelectorAll('.card').forEach(c=>c.style.display=c.dataset.nome.includes(q)?'':'none')}
 function contar(k){hit('total');hit(k)}
 hit('visitas');
-fetch('https://abacus.jasoncameron.dev/get/'+NS+'/total',{cache:'no-store'}).then(r=>r.json()).then(d=>document.getElementById('total').textContent=39+d.value).catch(()=>document.getElementById('total').textContent='—');
+fetch('https://abacus.jasoncameron.dev/get/'+NS+'/total',{cache:'no-store'}).then(r=>r.json()).then(d=>document.getElementById('total').textContent=39+(Number(d&&d.value)||0)).catch(()=>document.getElementById('total').textContent='39');
 </script></body></html>
